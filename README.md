@@ -7,7 +7,7 @@ A reusable Django package for managing multi-level alert thresholds with support
 ### From Git (Private Repository)
 
 ```bash
-pip install https://git-back.tabdl.me/m.zarei/django-multi-level-alert-thresholds
+pip install git+https://git-back.tabdl.me/m.zarei/django-multi-level-alert-thresholds.git
 ```
 
 ### From Local Path (Development)
