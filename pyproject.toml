@@ -3,7 +3,7 @@ requires = ["setuptools>=61.0", "wheel"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "django-alert-thresholds"
+name = "django-multi-level-alerts"
 version = "1.0.0"
 description = "A reusable Django package for managing multi-level alert thresholds with support for different metrics, operators, and alert levels"
 readme = "README.md"
@@ -45,10 +45,10 @@ dependencies = [
 ]
 
 [project.urls]
-"Homepage" = "https://github.com/zarei-dev/django-alert-thresholds"
-"Bug Tracker" = "https://github.com/zarei-dev/django-alert-thresholds/issues"
-"Source" = "https://github.com/zarei-dev/django-alert-thresholds"
-"Documentation" = "https://github.com/zarei-dev/django-alert-thresholds#readme"
+"Homepage" = "https://github.com/zarei-dev/django-multi-level-alerts"
+"Bug Tracker" = "https://github.com/zarei-dev/django-multi-level-alerts/issues"
+"Source" = "https://github.com/zarei-dev/django-multi-level-alerts"
+"Documentation" = "https://github.com/zarei-dev/django-multi-level-alerts#readme"
 
 [tool.setuptools.packages.find]
 where = ["."]
