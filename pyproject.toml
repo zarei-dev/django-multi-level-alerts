@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "django-multi-level-alerts"
-version = "1.0.0"
+version = "1.0.1"
 description = "A reusable Django package for managing multi-level alert thresholds with support for different metrics, operators, and alert levels"
 readme = "README.md"
 license = {text = "MIT"}
@@ -53,3 +53,6 @@ dependencies = [
 [tool.setuptools.packages.find]
 where = ["."]
 include = ["alert_thresholds*"]
+
+[tool.setuptools.package-data]
+alert_thresholds = ["templates/**/*.html"]
